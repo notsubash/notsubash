@@ -36,6 +36,9 @@ A parking planner that imagines a few seconds ahead, built to measure when that 
 <sub>PyTorch · JEPA · CEM · MPC · highway-env</sub>
 
 ### Agents and infrastructure
+**[claude-skills](https://github.com/notsubash/claude-skills)**<br>
+My Claude Code skills as a plugin marketplace, with a `skills` CLI that installs them per project, just for me, or globally, pinned by a lockfile. 15 of my own skills sit beside 11 reviewed, commit-pinned third-party plugins.<br>
+<sub>Claude Code plugins · Node.js · GitHub Actions</sub>
 
 **[Gavel](https://github.com/notsubash/Gavel)** · [write-up](https://www.subash-pandey.com/blog/building-an-idea-workbench)<br>
 A workspace for pressure-testing startup ideas: collect evidence, then run five parallel judges and a structured LangGraph debate, with readiness gates, versioned worksheets and a FastAPI SSE run engine on a durable SQLite event log.<br>
