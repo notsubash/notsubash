@@ -133,3 +133,4 @@ I contribute to open source. Merged PRs are listed in [my contributions repo](ht
 <sub>Also worked with: XGBoost · LanceDB · ColPali · NetworkX · Gephi · Matplotlib · Seaborn · Tableau · Grafana Loki · Stripe · Redux · Chart.js · Postman · HTML/CSS</sub>
 
 <p align="center"><sub>⚡Fun fact: I refactor life decisions.</sub></p>
+<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=notsubash&color=116E9C&style=flat-square&label=Profile+views"></p>
